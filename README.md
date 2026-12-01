@@ -28,7 +28,11 @@ Solutions are synced into one folder per problem (`<number>-<title>/`). This ind
 
 1. Attempt alone with a time limit
 2. If stuck , study the optimal approach solution
-3. Re-solve from scratch a few days later 
+3. Re-solve from scratch a few days later
+
+## Related
+
+- [neetcode-submissions](https://github.com/ajaton-dev/neetcode-submissions): my NeetCode.io submissions, auto-synced and organized by topic
 
 ## Languages
 
