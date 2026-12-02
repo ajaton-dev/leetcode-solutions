@@ -1,10 +1,3 @@
-#
-# @lc app=leetcode id=78 lang=python
-#
-# [78] Subsets
-#
-
-# @lc code=start
 class Solution(object):
     '''
         Solving Pick/No-Pick Backtracking problem
@@ -34,8 +27,14 @@ class Solution(object):
         backtrack(0) #? Start the method
 
         return result
-    
-print(Solution.subsets(None,[1 , 2 , 3])) 
-
 # @lc code=end
 
+    #* Time Complexity: O(n * 2^n)
+        #? At each index i , we make 2 recursive calls, creating a binary decision tree of height n with 2^n leaf nodes.
+        #? At each leaf node, we call path.copy(), which is an O(n) operation in the worst case
+        #? Multiplying the 2^n leaf nodes by O(n) copy time gives O(n * 2^n) total time
+
+    #* Total Space Complexity: O(n * 2^n) [Auxiliary Space: O(n)]
+        #? Auxiliary space: path list O(n) + call stack O(n) = O(n) 
+        #? Input space : nums = O(n)
+        #? Output space : result = O(n * 2^n) , since we store 2^n lists with an average length of n/2 (0 <= k <= n), giving O((n/2) * 2^n) = O(n * 2^n)
