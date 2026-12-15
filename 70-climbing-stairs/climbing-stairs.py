@@ -19,15 +19,16 @@ class Solution:
         # idx = [0 , 1 ,  2 ,  3 , ... , n-1]
         # step= [1 , 2 ,  3 ,  4 , ... ,  n ]
 
-        def recursion(k) :
-            if(dp[k-1] != -1):
-                return dp[k - 1]
+        def iterative():
+            for i in range(0 , n) :
+                if(dp[i] != -1):
+                    continue
 
-            dp[k-1] = recursion(k - 1) + recursion(k - 2)
-            return dp[k-1]
+                dp[i] = dp[i-1] + dp[i-2]
 
+            return dp[n-1]
 
-        return recursion(n)
+        return iterative()
 
         
 # @lc code=end
