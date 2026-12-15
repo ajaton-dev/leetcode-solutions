@@ -20,7 +20,7 @@ class Solution:
         # step= [1 , 2 ,  3 ,  4 , ... ,  n ]
 
         def iterative():
-            for i in range(0 , n) :
+            for i in range(2 , n) :
                 if(dp[i] != -1):
                     continue
 
