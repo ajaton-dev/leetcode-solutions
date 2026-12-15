@@ -8,7 +8,7 @@
 class Solution:
     def climbStairs(self, n: int) -> int:
 
-        if (n < 1 or n == 1 or n == 2):
+        if (n <= 2):
             return n
         
         dp : list[int] = [-1] * n # [-1 , -1 , -1 , ... , -1]
