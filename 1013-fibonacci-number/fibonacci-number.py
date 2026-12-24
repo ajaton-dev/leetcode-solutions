@@ -1,5 +1,16 @@
 class Solution:
     def fib(self, n: int) -> int:
-        if(n == 1 or n == 0):
+        if(n == 0 or n == 1):
             return n
-        return self.fib(n-1) + self.fib(n-2)
+        
+        dp: list[int] = [-1] * (n+1)
+        dp[0] = 0
+        dp[1] = 1
+
+        def recursive(n):
+            if dp[n] >= 0:
+                return dp[n]
+            dp[n] = recursive(n - 1) + recursive(n - 2)
+            return dp[n]
+        
+        return recursive(n)
