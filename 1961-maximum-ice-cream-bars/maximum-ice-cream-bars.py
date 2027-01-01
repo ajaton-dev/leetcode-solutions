@@ -5,10 +5,10 @@ class Solution:
 
         total = 0 
 
-        for i in range(n):
-            if(costs[i] <= coins):
+        for cost in costs:
+            if(cost <= coins):
                 total += 1
-                coins -= costs[i]
+                coins -= cost
             else:
                 break
         return total
